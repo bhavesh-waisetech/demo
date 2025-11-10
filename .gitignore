@@ -1,0 +1,51 @@
+# WordPress core
+/wp-admin/
+/wp-includes/
+
+# WordPress content uploads (media)
+/wp-content/uploads/
+
+# WordPress cache and temp files
+wp-content/cache/
+wp-content/backups/
+wp-content/upgrade/
+
+# Ignore default themes (keep your custom ones)
+/wp-content/themes/twenty*/
+
+# Ignore plugins except custom ones
+wp-content/plugins/*
+!wp-content/plugins/your-custom-plugin/
+
+# Ignore environment-specific config files
+wp-config.php
+wp-config-*.php
+
+# System files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# OS and IDE junk
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+node_modules/
+vendor/
+
+# Composer / npm lock files (optional)
+package-lock.json
+composer.lock
+
+# Backup and export files
+*.sql
+*.tar.gz
+*.zip
+*.bak
