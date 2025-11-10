@@ -11,7 +11,7 @@ wp-content/backups/
 wp-content/upgrade/
 
 # Ignore default themes (keep your custom ones)
-/wp-content/themes/twenty*/
+#/wp-content/themes/twenty*/
 
 # Ignore plugins except custom ones
 wp-content/plugins/*
